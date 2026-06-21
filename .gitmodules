@@ -1,0 +1,12 @@
+[submodule "zsh"]
+	path = zsh
+	url = https://github.com/8rents/zsh
+	branch = android
+[submodule "bash"]
+	path = bash
+	url = https://github.com/8rents/bash
+	branch = android
+[submodule "fish"]
+	path = fish
+	url = https://github.com/8rents/fish
+	branch = android
